@@ -1,5 +1,12 @@
 # Changelog
 
+## v26-modelo-neutro-azul
+
+- Aplicada a identidade neutra e azul com retrato em degradê na Home e estilos compartilhados nas páginas internas.
+- Simplificados os títulos e compactados os cards de situações, avaliações, demandas, atendimento, mídia e conteúdo gratuito.
+- Removida a foto duplicada em Sobre mim. Cada item da trajetória tem seu próprio box e a foto de teleconsulta aparece inteira.
+- Adicionada a folha de estilo complementar com cache v26. Mantidas as avaliações reais, a página de links e a configuração de produção.
+
 ## go-live-v23
 
 - Removido `noindex,nofollow` das sete páginas públicas após autorização explícita de go-live.
